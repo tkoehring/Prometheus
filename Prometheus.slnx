@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Sandbox/Sandbox.vcxproj" Id="1bc9dbf3-8ce6-475f-bc4a-03a9329fe1dc" />
+  <Project Path="Prometheus/Prometheus.vcxproj" Id="a05b699a-958e-4e8f-8868-a005b520ef78" />  
+</Solution>
